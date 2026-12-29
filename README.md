@@ -1,1 +1,3 @@
-# ra-pirmoji-naktis
+# RA „Pirmoji naktis“: kodavimo blokai
+
+Vidinė bandomoji versija. NOT AN OFFICIAL MINECRAFT EDUCATION PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.

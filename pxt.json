@@ -1,0 +1,25 @@
+{
+    "name": "ra-pirmoji-naktis",
+    "version": "0.0.1",
+    "description": "RA vidine bandomoji versija",
+    "dependencies": {
+        "core": "*",
+        "builder": "*"
+    },
+    "files": [
+        "README.md",
+        "custom.ts",
+        "custom.jres",
+        "mediena1.md",
+        "mediena2.md",
+        "mediena3.md",
+        "lentos.md",
+        "darbastalis.md",
+        "lazdeles.md"
+    ],
+    "public": true,
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "tsprj"
+}
