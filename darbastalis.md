@@ -9,7 +9,7 @@ Išmokyk Agentą, kaip pagaminti darbastalį. Jei reikia pagalbos, spausk lemput
 
 #### ~ tutorialhint
 Darbastalio išdėstymas
-![Darbastalio išdėstymas](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/v0.0.1/img/darbastalis.png "Darbastalio išdėstymas")
+![Darbastalio išdėstymas](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/e6016db637fbedc6b08c114c90c17b7ad7524a15/img/darbastalis.png "Darbastalio išdėstymas")
 
 ```ghost
 raIn.gaminti(ra.tuscias())
@@ -28,5 +28,5 @@ raIn.mokymas(function () {
 })
 ```
 ```package
-ra-pirmoji-naktis=github:krisvas333/ra-pirmoji-naktis#v0.0.1
+ra-pirmoji-naktis=github:krisvas333/ra-pirmoji-naktis#e6016db637fbedc6b08c114c90c17b7ad7524a15
 ```
