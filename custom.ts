@@ -28,6 +28,27 @@ namespace raIn {
         player.execute("scoreboard players add .suma ra " + n);
     }
 
+    /** patobulinti įrankį */
+    //% block="patobulinti: %t medžiaga: %m" blockId=ra_patobulinti inlineInputMode=inline
+    //% t.shadow="ra_tusciasIrankis" m.shadow="ra_tuscias"
+    export function patobulinti(t: number, m: number): void {
+        player.execute("scoreboard players add .suma ra " + (t + m));
+    }
+
+    /** statybinė medžiaga */
+    //% block="statybinė medžiaga: %n" blockId=ra_statybine
+    //% n.shadow="ra_tuscias"
+    export function statybine(n: number): void {
+        player.execute("scoreboard players add .suma ra " + n);
+    }
+
+    /** klasifikuoti kaip rūdą */
+    //% block="klasifikuoti kaip rūdą: %n" blockId=ra_ruda
+    //% n.shadow="ra_tuscias"
+    export function ruda(n: number): void {
+        player.execute("scoreboard players add .suma ra " + n);
+    }
+
     /** gamybos tinklelis */
     //% block="gamybos tinklelis %t" blockId=ra_tinklelis
     export function tinklelis(t: RaTinklelis): void {
@@ -45,11 +66,23 @@ namespace raIn {
                     y0 = Math.min(y0, y); y1 = Math.max(y1, y);
                     x0 = Math.min(x0, x); x1 = Math.max(x1, x);
                 }
-        const h = y1 - y0 + 1, w = x1 - x0 + 1;
-        if (kiek == 1) return 40000;                       // lentos
-        if (kiek == 4 && h == 2 && w == 2) return 20000;   // darbastalis
-        if (kiek == 2 && h == 2 && w == 1) return 30000;   // lazdelės
-        return 1000000;                                    // tokios formos nėra
+        if (kiek == 0) return 200000000;
+        let f = "";
+        for (let y = y0; y <= y1; y++) {
+            for (let x = x0; x <= x1; x++) f += eil[y].charAt(x) == "#" ? "#" : ".";
+            if (y < y1) f += "/";
+        }
+        if (f == "#") return 40000;                                 // lentos
+        if (f == "##/##") return 20000;                             // darbastalis
+        if (f == "#/#") return 30000;                               // lazdelės, fakelas
+        if (f == "###/.#./.#.") return 23000009;         // kirtiklis
+        if (f == "##/##/.#" || f == "##/##/#.") return 29000033;   // kirvis
+        if (f == "#/#/#") return 31000037;             // kastuvas
+        if (f == "##/##/##") return 37000039;            // durys
+        if (f == "###/#.#/###") return 41000051;      // krosnis
+        if (f == "#./.#" || f == ".#/#.") return 43000063;      // žirklės
+        if (f == "###/###") return 47000017;              // lova
+        return 200000000;                                          // tokios formos nėra
     }
 }
 
@@ -78,27 +111,77 @@ namespace ra {
     /** skaldytas akmuo */
     //% block="`raicons.akmuo` skaldytas akmuo"
     //% blockId=ra_akmuo
-    export function akmuo(): number { return 1000000; }
+    export function akmuo(): number { return 3000017; }
 
     /** žolė */
     //% block="`raicons.zole` žolė"
     //% blockId=ra_zole
-    export function zole(): number { return 1000000; }
+    export function zole(): number { return 200000000; }
 
     /** lava */
     //% block="`raicons.lava` lava"
     //% blockId=ra_lava
-    export function lava(): number { return 1000000; }
+    export function lava(): number { return 200000000; }
 
     /** sielų smėlis */
     //% block="`raicons.smelis` sielų smėlis"
     //% blockId=ra_smelis
-    export function smelis(): number { return 1000000; }
+    export function smelis(): number { return 200000000; }
 
     /** [tuščias blokas] */
     //% block="`raicons.tuscias`"
     //% blockId=ra_tuscias color="#8E8E8E"
-    export function tuscias(): number { return 1000000; }
+    export function tuscias(): number { return 200000000; }
+
+    /** lazdelė */
+    //% block="`raicons.lazdele` lazdelė"
+    //% blockId=ra_lazdele
+    export function lazdele(): number { return 5000011; }
+
+    /** anglis */
+    //% block="`raicons.anglis` anglis"
+    //% blockId=ra_anglis
+    export function anglis(): number { return 7000003; }
+
+    /** geležies luitas */
+    //% block="`raicons.luitas` geležies luitas"
+    //% blockId=ra_luitas
+    export function luitas(): number { return 11300027; }
+
+    /** vilna */
+    //% block="`raicons.vilna` vilna"
+    //% blockId=ra_vilna
+    export function vilna(): number { return 13000021; }
+
+    /** anglies rūda */
+    //% block="`raicons.angliesRuda` anglies rūda"
+    //% blockId=ra_angliesRuda
+    export function angliesRuda(): number { return 17000023; }
+
+    /** geležies rūda */
+    //% block="`raicons.geleziesRuda` geležies rūda"
+    //% blockId=ra_geleziesRuda
+    export function geleziesRuda(): number { return 19000013; }
+
+    /** kirtiklis */
+    //% block="`raicons.kirtiklis` kirtiklis"
+    //% blockId=ra_kirtiklis
+    export function kirtiklis(): number { return 53000071; }
+
+    /** kirvis */
+    //% block="`raicons.kirvis` kirvis"
+    //% blockId=ra_kirvis
+    export function kirvis(): number { return 59000029; }
+
+    /** kastuvas */
+    //% block="`raicons.kastuvas` kastuvas"
+    //% blockId=ra_kastuvas
+    export function kastuvas(): number { return 61000051; }
+
+    /** [tuščias įrankis] */
+    //% block="`raicons.tusciasIrankis`"
+    //% blockId=ra_tusciasIrankis color="#8E8E8E"
+    export function tusciasIrankis(): number { return 200000000; }
 
     /** 2x2 */
     //% blockId=ra_t2 block="2x2" imageLiteralColumns=2 imageLiteralRows=2 gridLiteral=1
