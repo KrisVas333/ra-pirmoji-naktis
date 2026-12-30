@@ -5,7 +5,7 @@
 # Patobulink įrankius
 
 ## Žingsnis
-Išmokyk Agentą, kad įrankius galima patobulinti kitomis medžiagomis. Patobulink kirvį, kirtiklį ir kastuvą į akmeninius. Jei reikia pagalbos, spausk lemputę. Kai norėsi tęsti, spausk paleidimo mygtuką.
+Išmokyk Agentą, kad įrankius galima patobulinti kitomis medžiagomis. Patobulink kirvį, kirtiklį ir kastuvą: paversk juos akmeniniais. Jei reikia pagalbos, spausk lemputę. Kai norėsi tęsti, spausk paleidimo mygtuką.
 
 #### ~ tutorialhint
 Kiekvieną įrankį patobulink skaldytu akmeniu.
