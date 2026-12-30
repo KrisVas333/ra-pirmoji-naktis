@@ -11,7 +11,7 @@ Išmokyk Agentą, kaip pagaminti fakelus. Jei reikia pagalbos, spausk lemputę. 
 
 Fakelo išdėstymas
 
-![Fakelo išdėstymas](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/e6016db637fbedc6b08c114c90c17b7ad7524a15/img/fakelai.png "Fakelo išdėstymas")
+![Fakelo išdėstymas](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/4163ebf1c8a8ecd75a97229400611280a03be460/img/fakelai.png "Fakelo išdėstymas")
 
 
 ```ghost
@@ -37,5 +37,5 @@ raIn.mokymas(function () {
 })
 ```
 ```package
-ra-pirmoji-naktis=github:krisvas333/ra-pirmoji-naktis#e6016db637fbedc6b08c114c90c17b7ad7524a15
+ra-pirmoji-naktis=github:krisvas333/ra-pirmoji-naktis#4163ebf1c8a8ecd75a97229400611280a03be460
 ```

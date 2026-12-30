@@ -11,15 +11,15 @@ Išmokyk Agentą, kad įrankius galima patobulinti kitomis medžiagomis. Patobul
 Kiekvieną įrankį patobulink skaldytu akmeniu.
 Kirtiklis
 
-![Kirtiklis](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/e6016db637fbedc6b08c114c90c17b7ad7524a15/img/akmeniniai1.png "Kirtiklis")
+![Kirtiklis](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/4163ebf1c8a8ecd75a97229400611280a03be460/img/akmeniniai1.png "Kirtiklis")
 
 Kirvis
 
-![Kirvis](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/e6016db637fbedc6b08c114c90c17b7ad7524a15/img/akmeniniai2.png "Kirvis")
+![Kirvis](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/4163ebf1c8a8ecd75a97229400611280a03be460/img/akmeniniai2.png "Kirvis")
 
 Kastuvas
 
-![Kastuvas](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/e6016db637fbedc6b08c114c90c17b7ad7524a15/img/akmeniniai3.png "Kastuvas")
+![Kastuvas](https://raw.githubusercontent.com/krisvas333/ra-pirmoji-naktis/4163ebf1c8a8ecd75a97229400611280a03be460/img/akmeniniai3.png "Kastuvas")
 
 
 ```ghost
@@ -38,5 +38,5 @@ raIn.mokymas(function () {
 })
 ```
 ```package
-ra-pirmoji-naktis=github:krisvas333/ra-pirmoji-naktis#e6016db637fbedc6b08c114c90c17b7ad7524a15
+ra-pirmoji-naktis=github:krisvas333/ra-pirmoji-naktis#4163ebf1c8a8ecd75a97229400611280a03be460
 ```
