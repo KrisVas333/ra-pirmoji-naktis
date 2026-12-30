@@ -25,7 +25,8 @@
         "gelezis.md",
         "krosnis.md",
         "zirkles.md",
-        "lova.md"
+        "lova.md",
+        "bandymas.md"
     ],
     "public": true,
     "supportedTargets": [
